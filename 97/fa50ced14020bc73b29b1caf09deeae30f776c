@@ -1,0 +1,49 @@
+Packages/Models/Sources/Models/Enums.swift
+  s_94de9237bcced2::t_918b86d47856ab 1-26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "97fa50ced14020bc73b29b1caf09deeae30f776c",
+  "prompts": {},
+  "sessions": {
+    "s_94de9237bcced2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "73d52797-e9ea-405f-a13c-a1f0264b5abb",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Thanh-Nhon Nguyen <thanh-nhon.nguyen@proton.ch>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 4,
+        "output_tokens": 969,
+        "cache_creation_input_tokens": 3953,
+        "cache_read_input_tokens": 160904
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 4,
+          "output_tokens": 969,
+          "cache_creation_input_tokens": 3953,
+          "cache_read_input_tokens": 160904
+        }
+      },
+      "tool_uses": {
+        "bash": 2
+      }
+    },
+    "by_prompt": {
+      "s_94de9237bcced2": {
+        "input_tokens": 4,
+        "output_tokens": 969,
+        "cache_creation_input_tokens": 3953,
+        "cache_read_input_tokens": 160904
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
