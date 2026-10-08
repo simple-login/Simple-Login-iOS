@@ -1,0 +1,83 @@
+Packages/Models/Tests/ModelsTests/Fixtures/DeletedAliases.json
+  s_94de9237bcced2::t_4b4e8baa6c4123 1-8
+Packages/Models/Tests/ModelsTests/Fixtures/Ok.json
+  s_94de9237bcced2::t_4b4e8baa6c4123 1-3
+Packages/Models/Tests/ModelsTests/Fixtures/Contacts.json
+  s_94de9237bcced2::t_4b4e8baa6c4123 1-27
+Packages/Models/Tests/ModelsTests/ResponsesTests.swift
+  s_94de9237bcced2::t_4b4e8baa6c4123 1-45
+Packages/Models/Tests/ModelsTests/Fixtures/Updated.json
+  s_94de9237bcced2::t_4b4e8baa6c4123 1-3
+Packages/Models/Tests/ModelsTests/Fixtures/Mailboxes.json
+  s_94de9237bcced2::t_4b4e8baa6c4123 1-12
+Packages/Models/Sources/Models/Responses.swift
+  s_94de9237bcced2::t_4b4e8baa6c4123 1-175
+Packages/Models/Tests/ModelsTests/Fixtures/ErrorResponse3.json
+  s_94de9237bcced2::t_4b4e8baa6c4123 1-4
+Packages/Models/Tests/ModelsTests/Fixtures/Aliases.json
+  s_94de9237bcced2::t_4b4e8baa6c4123 1-34
+Packages/Models/Tests/ModelsTests/Fixtures/ErrorResponse2.json
+  s_94de9237bcced2::t_4b4e8baa6c4123 1-4
+Packages/Models/Tests/ModelsTests/Fixtures/Message.json
+  s_94de9237bcced2::t_4b4e8baa6c4123 1-3
+Packages/Models/Tests/ModelsTests/Fixtures/Enabled.json
+  s_94de9237bcced2::t_4b4e8baa6c4123 1-3
+Packages/Models/Tests/ModelsTests/Fixtures/Activities.json
+  s_94de9237bcced2::t_4b4e8baa6c4123 1-12
+Packages/Models/Tests/ModelsTests/Fixtures/CustomDomainResponse.json
+  s_94de9237bcced2::t_4b4e8baa6c4123 1-18
+Packages/Models/Tests/ModelsTests/Fixtures/CustomDomains.json
+  s_94de9237bcced2::t_4b4e8baa6c4123 1-36
+Packages/Models/Tests/ModelsTests/Fixtures/BlockForward.json
+  s_94de9237bcced2::t_4b4e8baa6c4123 1-3
+Packages/Models/Tests/ModelsTests/Fixtures/Deleted.json
+  s_94de9237bcced2::t_4b4e8baa6c4123 1-3
+Packages/Models/Tests/ModelsTests/Fixtures/ErrorResponse1.json
+  s_94de9237bcced2::t_4b4e8baa6c4123 1-3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "96a6cb963a3f016a49c97cb565c99b33225dbcdb",
+  "prompts": {},
+  "sessions": {
+    "s_94de9237bcced2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "73d52797-e9ea-405f-a13c-a1f0264b5abb",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Thanh-Nhon Nguyen <thanh-nhon.nguyen@proton.ch>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 4,
+        "output_tokens": 3677,
+        "cache_creation_input_tokens": 797,
+        "cache_read_input_tokens": 156229
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 4,
+          "output_tokens": 3677,
+          "cache_creation_input_tokens": 797,
+          "cache_read_input_tokens": 156229
+        }
+      },
+      "tool_uses": {
+        "bash": 2
+      }
+    },
+    "by_prompt": {
+      "s_94de9237bcced2": {
+        "input_tokens": 4,
+        "output_tokens": 3677,
+        "cache_creation_input_tokens": 797,
+        "cache_read_input_tokens": 156229
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
