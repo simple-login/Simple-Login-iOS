@@ -1,0 +1,77 @@
+Packages/Models/Tests/ModelsTests/EncodingTests.swift
+  s_94de9237bcced2::t_317c454b67da65 1-45
+Packages/Models/Sources/Models/Settings.swift
+  s_94de9237bcced2::t_317c454b67da65 1-37,39-56,60-70
+  s_94de9237bcced2::t_295f245f593c75 38
+  s_94de9237bcced2::t_79877fb65642d8 57-59
+Packages/Models/Tests/ModelsTests/Fixtures/UserLogin2.json
+  s_94de9237bcced2::t_317c454b67da65 1-7
+Packages/Models/Tests/ModelsTests/Fixtures/ApiKey.json
+  s_94de9237bcced2::t_317c454b67da65 1-3
+Packages/Models/Tests/ModelsTests/Fixtures/UserSettings.json
+  s_94de9237bcced2::t_317c454b67da65 1-7
+Packages/Models/Tests/ModelsTests/DecodingTests.swift
+  s_94de9237bcced2::t_317c454b67da65 146-226
+Packages/Models/Tests/ModelsTests/Fixtures/UserInfo1.json
+  s_94de9237bcced2::t_317c454b67da65 1-9
+Packages/Models/Tests/ModelsTests/Fixtures/UserLogin1.json
+  s_94de9237bcced2::t_317c454b67da65 1-7
+Packages/Models/Tests/ModelsTests/UserInfoTests.swift
+  s_94de9237bcced2::t_317c454b67da65 1-24
+Packages/Models/Tests/ModelsTests/Fixtures/UserInfo2.json
+  s_94de9237bcced2::t_317c454b67da65 1-10
+Packages/Models/Tests/ModelsTests/Fixtures/Stats.json
+  s_94de9237bcced2::t_317c454b67da65 1-6
+Packages/Models/Tests/ModelsTests/Fixtures/Token.json
+  s_94de9237bcced2::t_317c454b67da65 1-3
+Packages/Models/Tests/ModelsTests/Fixtures/UsableDomain.json
+  s_94de9237bcced2::t_317c454b67da65 1-4
+Packages/Models/Sources/Models/User.swift
+  s_94de9237bcced2::t_317c454b67da65 1-151
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ea61429da14505ba82ed31d202409c8e31853d06",
+  "prompts": {},
+  "sessions": {
+    "s_94de9237bcced2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "73d52797-e9ea-405f-a13c-a1f0264b5abb",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Thanh-Nhon Nguyen <thanh-nhon.nguyen@proton.ch>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 8,
+        "output_tokens": 6919,
+        "cache_creation_input_tokens": 9801,
+        "cache_read_input_tokens": 287674
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 8,
+          "output_tokens": 6919,
+          "cache_creation_input_tokens": 9801,
+          "cache_read_input_tokens": 287674
+        }
+      },
+      "tool_uses": {
+        "bash": 4
+      }
+    },
+    "by_prompt": {
+      "s_94de9237bcced2": {
+        "input_tokens": 8,
+        "output_tokens": 6919,
+        "cache_creation_input_tokens": 9801,
+        "cache_read_input_tokens": 287674
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
