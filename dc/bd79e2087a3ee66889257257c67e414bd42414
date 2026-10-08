@@ -1,0 +1,55 @@
+Packages/Models/Sources/Models/Preferences.swift
+  s_94de9237bcced2::t_c28c2eb36be285 3-96,100-104,107-111,114-115,117-121,124-127,134-145,151,153,160-162
+  s_94de9237bcced2::t_302211cbe6fde9 1-2,152,154-158
+  s_94de9237bcced2::t_b9804e38bc052b 97-99,105-106,112-113,116,122-123,128-133,146-150
+  s_94de9237bcced2::t_93e577865b2354 159
+Packages/Models/Tests/ModelsTests/PreferencesTests.swift
+  s_94de9237bcced2::t_302211cbe6fde9 43-46
+  s_94de9237bcced2::t_c28c2eb36be285 1-42,47-48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "dcbd79e2087a3ee66889257257c67e414bd42414",
+  "prompts": {},
+  "sessions": {
+    "s_94de9237bcced2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "73d52797-e9ea-405f-a13c-a1f0264b5abb",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Thanh-Nhon Nguyen <thanh-nhon.nguyen@proton.ch>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 10,
+        "output_tokens": 5837,
+        "cache_creation_input_tokens": 11238,
+        "cache_read_input_tokens": 434276
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 10,
+          "output_tokens": 5837,
+          "cache_creation_input_tokens": 11238,
+          "cache_read_input_tokens": 434276
+        }
+      },
+      "tool_uses": {
+        "bash": 5
+      }
+    },
+    "by_prompt": {
+      "s_94de9237bcced2": {
+        "input_tokens": 10,
+        "output_tokens": 5837,
+        "cache_creation_input_tokens": 11238,
+        "cache_read_input_tokens": 434276
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
