@@ -26,6 +26,20 @@ Packages/Models/Sources/Models/Alias.swift
       "human_author": "Thanh-Nhon Nguyen <thanh-nhon.nguyen@proton.ch>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 333,
+    "ai_accepted": 333,
+    "git_diff_deleted_lines": 0,
+    "git_diff_added_lines": 333,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 333,
+        "ai_accepted": 333
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
@@ -54,6 +68,10 @@ Packages/Models/Sources/Models/Alias.swift
         "cache_read_input_tokens": 122655
       }
     }
+  },
+  "activity": {
+    "added_sloc": 301,
+    "checkpoints": 1
   },
   "proton_build": "1.7.6-proton.8"
 }
