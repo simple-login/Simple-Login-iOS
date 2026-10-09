@@ -1,0 +1,56 @@
+Packages/Core/Tests/NetworkingTests/APIClientTests.swift
+  s_a53dd13a1bded1::t_950af60bca707a 1-155
+Packages/Core/Sources/Networking/APIClient.swift
+  s_a53dd13a1bded1::t_de6621cada5dc8 1-81
+Packages/Core/Package.swift
+  s_a53dd13a1bded1::t_de6621cada5dc8 35-37,62-66,69
+  s_a53dd13a1bded1::t_39f65a52c66489 34
+Packages/Core/Sources/NetworkingMocks/StubURLProtocol.swift
+  s_a53dd13a1bded1::t_de6621cada5dc8 1-74
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "85c8beec94052ba7e7be8fa67d913b75f656104b",
+  "prompts": {},
+  "sessions": {
+    "s_a53dd13a1bded1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "27f637b0-bd46-40a6-aaa0-858e43c6ba80",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Thanh-Nhon Nguyen <thanh-nhon.nguyen@proton.ch>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 6,
+        "output_tokens": 5336,
+        "cache_creation_input_tokens": 3976,
+        "cache_read_input_tokens": 198025
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 6,
+          "output_tokens": 5336,
+          "cache_creation_input_tokens": 3976,
+          "cache_read_input_tokens": 198025
+        }
+      },
+      "tool_uses": {
+        "bash": 3
+      }
+    },
+    "by_prompt": {
+      "s_a53dd13a1bded1": {
+        "input_tokens": 6,
+        "output_tokens": 5336,
+        "cache_creation_input_tokens": 3976,
+        "cache_read_input_tokens": 198025
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
