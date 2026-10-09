@@ -23,6 +23,20 @@ Packages/Core/Sources/Networking/Endpoints/MailboxEndpoints.swift
       "human_author": "Thanh-Nhon Nguyen <thanh-nhon.nguyen@proton.ch>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 326,
+    "ai_accepted": 326,
+    "git_diff_deleted_lines": 0,
+    "git_diff_added_lines": 326,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 326,
+        "ai_accepted": 326
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
@@ -51,6 +65,12 @@ Packages/Core/Sources/Networking/Endpoints/MailboxEndpoints.swift
         "cache_read_input_tokens": 262603
       }
     }
+  },
+  "activity": {
+    "added_sloc": 263,
+    "deleted_sloc": 2,
+    "checkpoints": 2,
+    "span_seconds": 16
   },
   "proton_build": "1.7.6-proton.8"
 }
