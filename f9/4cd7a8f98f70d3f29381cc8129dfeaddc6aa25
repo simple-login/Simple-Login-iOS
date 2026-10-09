@@ -31,6 +31,20 @@ Packages/Core/Sources/Networking/Endpoints/AliasEndpoints.swift
       "human_author": "Martin Lukacs <martin.lukacs@proton.ch>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 87,
+    "ai_accepted": 87,
+    "git_diff_deleted_lines": 22,
+    "git_diff_added_lines": 87,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 87,
+        "ai_accepted": 87
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
@@ -80,6 +94,12 @@ Packages/Core/Sources/Networking/Endpoints/AliasEndpoints.swift
         "cache_read_input_tokens": 3012985
       }
     }
+  },
+  "activity": {
+    "added_sloc": 110,
+    "deleted_sloc": 53,
+    "checkpoints": 15,
+    "span_seconds": 2028
   },
   "proton_build": "1.7.6-proton.8"
 }
