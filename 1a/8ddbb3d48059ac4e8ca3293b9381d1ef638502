@@ -27,6 +27,20 @@ Packages/Core/Sources/Networking/APIError.swift
       "human_author": "Thanh-Nhon Nguyen <thanh-nhon.nguyen@proton.ch>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 162,
+    "ai_accepted": 162,
+    "git_diff_deleted_lines": 5,
+    "git_diff_added_lines": 162,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 162,
+        "ai_accepted": 162
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
@@ -71,6 +85,12 @@ Packages/Core/Sources/Networking/APIError.swift
         "cache_read_input_tokens": 691557
       }
     }
+  },
+  "activity": {
+    "added_sloc": 145,
+    "deleted_sloc": 5,
+    "checkpoints": 4,
+    "span_seconds": 39
   },
   "proton_build": "1.7.6-proton.8"
 }
