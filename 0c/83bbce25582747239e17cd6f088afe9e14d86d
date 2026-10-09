@@ -20,6 +20,20 @@ Packages/Core/Sources/Networking/Endpoints/ContactEndpoints.swift
       "human_author": "Thanh-Nhon Nguyen <thanh-nhon.nguyen@proton.ch>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 547,
+    "ai_accepted": 547,
+    "git_diff_deleted_lines": 0,
+    "git_diff_added_lines": 547,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 547,
+        "ai_accepted": 547
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
@@ -48,6 +62,11 @@ Packages/Core/Sources/Networking/Endpoints/ContactEndpoints.swift
         "cache_read_input_tokens": 239600
       }
     }
+  },
+  "activity": {
+    "added_sloc": 441,
+    "checkpoints": 2,
+    "span_seconds": 21
   },
   "proton_build": "1.7.6-proton.8"
 }
