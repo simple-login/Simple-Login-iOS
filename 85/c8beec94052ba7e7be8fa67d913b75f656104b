@@ -23,6 +23,20 @@ Packages/Core/Sources/NetworkingMocks/StubURLProtocol.swift
       "human_author": "Thanh-Nhon Nguyen <thanh-nhon.nguyen@proton.ch>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 320,
+    "ai_accepted": 320,
+    "git_diff_deleted_lines": 1,
+    "git_diff_added_lines": 320,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 320,
+        "ai_accepted": 320
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
@@ -51,6 +65,12 @@ Packages/Core/Sources/NetworkingMocks/StubURLProtocol.swift
         "cache_read_input_tokens": 198025
       }
     }
+  },
+  "activity": {
+    "added_sloc": 281,
+    "deleted_sloc": 1,
+    "checkpoints": 2,
+    "span_seconds": 22
   },
   "proton_build": "1.7.6-proton.8"
 }
