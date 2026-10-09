@@ -24,6 +24,20 @@ Packages/Core/Tests/NetworkingTests/EndpointEncodingTests.swift
       "human_author": "Thanh-Nhon Nguyen <thanh-nhon.nguyen@proton.ch>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 507,
+    "ai_accepted": 507,
+    "git_diff_deleted_lines": 0,
+    "git_diff_added_lines": 507,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 507,
+        "ai_accepted": 507
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
@@ -52,6 +66,11 @@ Packages/Core/Tests/NetworkingTests/EndpointEncodingTests.swift
         "cache_read_input_tokens": 365391
       }
     }
+  },
+  "activity": {
+    "added_sloc": 400,
+    "checkpoints": 3,
+    "span_seconds": 22
   },
   "proton_build": "1.7.6-proton.8"
 }
