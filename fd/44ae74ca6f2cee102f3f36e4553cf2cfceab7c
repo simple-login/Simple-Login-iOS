@@ -1,0 +1,57 @@
+Packages/Core/Sources/Networking/Endpoints/SettingEndpoints.swift
+  s_a53dd13a1bded1::t_451c2441b8f02e 1-93,95-96,98-99,101-102,104-108
+  s_a53dd13a1bded1::t_0c409d04ead62b 94,97,100,103
+Packages/Core/Sources/Networking/Endpoints/UserEndpoints.swift
+  s_a53dd13a1bded1::t_451c2441b8f02e 1-126,128-133
+  s_a53dd13a1bded1::t_0c409d04ead62b 127
+Packages/Core/Sources/Networking/Endpoints/AuthEndpoints.swift
+  s_a53dd13a1bded1::t_451c2441b8f02e 1-177
+Packages/Core/Tests/NetworkingTests/EndpointEncodingTests.swift
+  s_a53dd13a1bded1::t_79f6f479b17658 1-89
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "fd44ae74ca6f2cee102f3f36e4553cf2cfceab7c",
+  "prompts": {},
+  "sessions": {
+    "s_a53dd13a1bded1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "27f637b0-bd46-40a6-aaa0-858e43c6ba80",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Thanh-Nhon Nguyen <thanh-nhon.nguyen@proton.ch>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 10,
+        "output_tokens": 6940,
+        "cache_creation_input_tokens": 8636,
+        "cache_read_input_tokens": 365391
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 10,
+          "output_tokens": 6940,
+          "cache_creation_input_tokens": 8636,
+          "cache_read_input_tokens": 365391
+        }
+      },
+      "tool_uses": {
+        "bash": 5
+      }
+    },
+    "by_prompt": {
+      "s_a53dd13a1bded1": {
+        "input_tokens": 10,
+        "output_tokens": 6940,
+        "cache_creation_input_tokens": 8636,
+        "cache_read_input_tokens": 365391
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
