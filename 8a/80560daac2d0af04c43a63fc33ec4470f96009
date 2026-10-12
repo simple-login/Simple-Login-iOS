@@ -1,0 +1,15 @@
+Packages/Core/Sources/Networking/APIClient.swift
+  h_0c03334d557498 87
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "8a80560daac2d0af04c43a63fc33ec4470f96009",
+  "prompts": {},
+  "humans": {
+    "h_0c03334d557498": {
+      "author": "Martin Lukacs <martin.lukacs@proton.ch>"
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
