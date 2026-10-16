@@ -35,6 +35,20 @@ Packages/Core/Sources/Networking/APIError.swift
       "human_author": "Martin Lukacs <martin.lukacs@proton.ch>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 85,
+    "ai_accepted": 85,
+    "git_diff_deleted_lines": 9,
+    "git_diff_added_lines": 85,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 85,
+        "ai_accepted": 85
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
@@ -86,6 +100,12 @@ Packages/Core/Sources/Networking/APIError.swift
         "cache_read_input_tokens": 8707566
       }
     }
+  },
+  "activity": {
+    "added_sloc": 90,
+    "deleted_sloc": 22,
+    "checkpoints": 11,
+    "span_seconds": 262
   },
   "proton_build": "1.7.6-proton.8"
 }
