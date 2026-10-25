@@ -1,0 +1,50 @@
+Packages/Core/Sources/Networking/Endpoint.swift
+  s_7aab5961c560f8::t_2c6f8c612eff14 18-21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "1b3f54afcd46905bd10ad4287d3ea089a3b5b004",
+  "prompts": {},
+  "sessions": {
+    "s_7aab5961c560f8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e7202224-ce13-425b-9347-a55425c7c25c",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Thanh-Nhon Nguyen <thanh-nhon.nguyen@proton.ch>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 8,
+        "output_tokens": 825,
+        "cache_creation_input_tokens": 11595,
+        "cache_read_input_tokens": 75728
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 8,
+          "output_tokens": 825,
+          "cache_creation_input_tokens": 11595,
+          "cache_read_input_tokens": 75728
+        }
+      },
+      "tool_uses": {
+        "bash": 4,
+        "edit": 1
+      }
+    },
+    "by_prompt": {
+      "s_7aab5961c560f8": {
+        "input_tokens": 8,
+        "output_tokens": 825,
+        "cache_creation_input_tokens": 11595,
+        "cache_read_input_tokens": 75728
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
