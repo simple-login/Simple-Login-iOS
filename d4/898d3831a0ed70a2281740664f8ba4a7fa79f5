@@ -56,9 +56,25 @@ Packages/Core/Sources/Storage/KeychainStore.swift
         }
       },
       "tool_uses": {
-        "bash": 11,
-        "edit": 1,
+        "bash": 18,
+        "edit": 2,
         "write": 1
+      }
+    },
+    "carried": {
+      "total": {
+        "input_tokens": 28,
+        "output_tokens": 3149,
+        "cache_creation_input_tokens": 6347,
+        "cache_read_input_tokens": 472672
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 28,
+          "output_tokens": 3149,
+          "cache_creation_input_tokens": 6347,
+          "cache_read_input_tokens": 472672
+        }
       }
     },
     "by_prompt": {
@@ -70,6 +86,7 @@ Packages/Core/Sources/Storage/KeychainStore.swift
       }
     },
     "origins": [
+      "d4898d3831a0ed70a2281740664f8ba4a7fa79f5",
       "f5da39cb8cb2648cfc46140ab5623ea2155944f0"
     ]
   },
