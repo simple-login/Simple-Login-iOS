@@ -91,10 +91,8 @@ Packages/Core/Sources/Storage/KeychainStore.swift
     ]
   },
   "activity": {
-    "added_sloc": 227,
-    "deleted_sloc": 4,
-    "checkpoints": 6,
-    "span_seconds": 118
+    "added_sloc": 223,
+    "checkpoints": 1
   },
   "proton_build": "1.7.6-proton.8"
 }
