@@ -168,6 +168,20 @@ Packages/Models/Tests/ModelsTests/ResponsesTests.swift
       "human_author": "Thanh-Nhon Nguyen <thanh-nhon.nguyen@proton.ch>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 1540,
+    "ai_accepted": 1540,
+    "git_diff_deleted_lines": 0,
+    "git_diff_added_lines": 1540,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 1540,
+        "ai_accepted": 1540
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
@@ -212,6 +226,10 @@ Packages/Models/Tests/ModelsTests/ResponsesTests.swift
         "cache_read_input_tokens": 203671
       }
     }
+  },
+  "activity": {
+    "added_sloc": 1463,
+    "checkpoints": 1
   },
   "proton_build": "1.7.6-proton.8"
 }
