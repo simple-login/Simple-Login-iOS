@@ -24,6 +24,20 @@ Packages/Core/Tests/StorageTests/SessionStoreTests.swift
       "human_author": "Thanh-Nhon Nguyen <thanh-nhon.nguyen@proton.ch>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 125,
+    "ai_accepted": 125,
+    "git_diff_deleted_lines": 25,
+    "git_diff_added_lines": 125,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 125,
+        "ai_accepted": 125
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
@@ -68,6 +82,12 @@ Packages/Core/Tests/StorageTests/SessionStoreTests.swift
         "cache_read_input_tokens": 146476
       }
     }
+  },
+  "activity": {
+    "added_sloc": 106,
+    "deleted_sloc": 23,
+    "checkpoints": 2,
+    "span_seconds": 11
   },
   "proton_build": "1.7.6-proton.8"
 }
