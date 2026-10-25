@@ -16,6 +16,20 @@
       "human_author": "Thanh-Nhon Nguyen <thanh-nhon.nguyen@proton.ch>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 84,
+    "ai_accepted": 84,
+    "git_diff_deleted_lines": 0,
+    "git_diff_added_lines": 84,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 84,
+        "ai_accepted": 84
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
