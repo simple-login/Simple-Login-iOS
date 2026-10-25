@@ -25,6 +25,20 @@ Packages/Core/Sources/Storage/KeychainStore.swift
       "human_author": "Thanh-Nhon Nguyen <thanh-nhon.nguyen@proton.ch>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 260,
+    "ai_accepted": 260,
+    "git_diff_deleted_lines": 4,
+    "git_diff_added_lines": 260,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 260,
+        "ai_accepted": 260
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
@@ -55,6 +69,12 @@ Packages/Core/Sources/Storage/KeychainStore.swift
         "cache_read_input_tokens": 749976
       }
     }
+  },
+  "activity": {
+    "added_sloc": 227,
+    "deleted_sloc": 4,
+    "checkpoints": 6,
+    "span_seconds": 118
   },
   "proton_build": "1.7.6-proton.8"
 }
