@@ -26,6 +26,20 @@ Packages/Core/Sources/StorageMocks/InMemoryKeychain.swift
       "human_author": "Thanh-Nhon Nguyen <thanh-nhon.nguyen@proton.ch>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 255,
+    "ai_accepted": 255,
+    "git_diff_deleted_lines": 13,
+    "git_diff_added_lines": 255,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 255,
+        "ai_accepted": 255
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
@@ -55,6 +69,12 @@ Packages/Core/Sources/StorageMocks/InMemoryKeychain.swift
         "cache_read_input_tokens": 253072
       }
     }
+  },
+  "activity": {
+    "added_sloc": 225,
+    "deleted_sloc": 23,
+    "checkpoints": 5,
+    "span_seconds": 16
   },
   "proton_build": "1.7.6-proton.8"
 }
