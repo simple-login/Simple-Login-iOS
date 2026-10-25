@@ -1,0 +1,88 @@
+Packages/Models/Sources/Models/Preferences.swift
+  s_b0cc393cf66dfd::t_ced82a46b44927 183-219
+Packages/Models/Tests/ModelsTests/PreferencesTests.swift
+  s_b0cc393cf66dfd::t_ced82a46b44927 69-96
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "58070d9782d2d766ddeb376b08cd10c9aa8a2fd8",
+  "prompts": {},
+  "sessions": {
+    "s_b0cc393cf66dfd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2c1dc58b-5be2-458c-9a3d-5e5ec439af22",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Thanh-Nhon Nguyen <thanh-nhon.nguyen@proton.ch>"
+    }
+  },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 65,
+    "ai_accepted": 65,
+    "git_diff_deleted_lines": 0,
+    "git_diff_added_lines": 65,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 65,
+        "ai_accepted": 65
+      }
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 26,
+        "output_tokens": 9208,
+        "cache_creation_input_tokens": 47311,
+        "cache_read_input_tokens": 507565
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 26,
+          "output_tokens": 9208,
+          "cache_creation_input_tokens": 47311,
+          "cache_read_input_tokens": 507565
+        }
+      },
+      "tool_uses": {
+        "bash": 13
+      }
+    },
+    "carried": {
+      "total": {
+        "input_tokens": 32,
+        "output_tokens": 4652,
+        "cache_creation_input_tokens": 20493,
+        "cache_read_input_tokens": 549703
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 32,
+          "output_tokens": 4652,
+          "cache_creation_input_tokens": 20493,
+          "cache_read_input_tokens": 549703
+        }
+      }
+    },
+    "by_prompt": {
+      "s_b0cc393cf66dfd": {
+        "input_tokens": 26,
+        "output_tokens": 9208,
+        "cache_creation_input_tokens": 47311,
+        "cache_read_input_tokens": 507565
+      }
+    },
+    "origins": [
+      "8ee3040e152562e0338a7e5bff1028b93d708a5e"
+    ]
+  },
+  "activity": {
+    "added_sloc": 58,
+    "checkpoints": 1
+  },
+  "proton_build": "1.7.6-proton.8"
+}

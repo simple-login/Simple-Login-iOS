@@ -1,0 +1,96 @@
+Packages/Core/Package.resolved
+  s_821b9f7d20c23c::t_9842d8ec079a50 1-15
+Packages/Core/Sources/Storage/KeychainStore.swift
+  s_821b9f7d20c23c::t_3d64d09e2867a4 2,71,75-80,85,90-95,97,100-106
+Packages/App/Package.resolved
+  s_821b9f7d20c23c::t_a8f307584ac6e0 12-20
+Packages/Core/Package.swift
+  s_821b9f7d20c23c::t_9842d8ec079a50 48,78-81
+SimpleLogin.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved
+  s_821b9f7d20c23c::t_bb5e9b7786eea6 2,12-20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "03185c473294d8bfa5a2fbdd1164f47841fcf1bb",
+  "prompts": {},
+  "sessions": {
+    "s_821b9f7d20c23c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "47d70b93-e6f9-4d33-b2c2-88d787393ad4",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Thanh-Nhon Nguyen <thanh-nhon.nguyen@proton.ch>"
+    }
+  },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 4,
+    "ai_additions": 62,
+    "ai_accepted": 62,
+    "git_diff_deleted_lines": 55,
+    "git_diff_added_lines": 66,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 62,
+        "ai_accepted": 62
+      }
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 26,
+        "output_tokens": 4069,
+        "cache_creation_input_tokens": 28450,
+        "cache_read_input_tokens": 423147
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 26,
+          "output_tokens": 4069,
+          "cache_creation_input_tokens": 28450,
+          "cache_read_input_tokens": 423147
+        }
+      },
+      "tool_uses": {
+        "bash": 13
+      }
+    },
+    "carried": {
+      "total": {
+        "input_tokens": 22,
+        "output_tokens": 5684,
+        "cache_creation_input_tokens": 8595,
+        "cache_read_input_tokens": 520889
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 22,
+          "output_tokens": 5684,
+          "cache_creation_input_tokens": 8595,
+          "cache_read_input_tokens": 520889
+        }
+      }
+    },
+    "by_prompt": {
+      "s_821b9f7d20c23c": {
+        "input_tokens": 26,
+        "output_tokens": 4069,
+        "cache_creation_input_tokens": 28450,
+        "cache_read_input_tokens": 423147
+      }
+    },
+    "origins": [
+      "d14252bb268e012322cc6066c4ff2e1825e5e642"
+    ]
+  },
+  "activity": {
+    "added_sloc": 64,
+    "deleted_sloc": 53,
+    "checkpoints": 4,
+    "span_seconds": 45
+  },
+  "proton_build": "1.7.6-proton.8"
+}
