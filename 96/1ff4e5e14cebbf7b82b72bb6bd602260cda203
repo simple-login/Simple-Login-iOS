@@ -22,6 +22,20 @@ SimpleLogin.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved
       "human_author": "Thanh-Nhon Nguyen <thanh-nhon.nguyen@proton.ch>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 47,
+    "ai_accepted": 47,
+    "git_diff_deleted_lines": 55,
+    "git_diff_added_lines": 47,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 47,
+        "ai_accepted": 47
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
@@ -66,6 +80,12 @@ SimpleLogin.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved
         "cache_read_input_tokens": 423147
       }
     }
+  },
+  "activity": {
+    "added_sloc": 64,
+    "deleted_sloc": 53,
+    "checkpoints": 4,
+    "span_seconds": 45
   },
   "proton_build": "1.7.6-proton.8"
 }
