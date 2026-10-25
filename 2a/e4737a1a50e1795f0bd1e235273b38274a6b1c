@@ -1,0 +1,81 @@
+Packages/Core/Sources/Networking/Endpoints/CustomDomainEndpoints.swift
+  s_842c3773400db0::t_1f39f889cb8000 34
+Packages/Core/Sources/Networking/Endpoint.swift
+  s_842c3773400db0::t_1f39f889cb8000 4-6,16,29
+Packages/Core/Sources/Networking/Endpoints/SettingEndpoints.swift
+  s_842c3773400db0::t_1f39f889cb8000 32
+Packages/Core/Sources/Networking/Endpoints/AuthEndpoints.swift
+  s_842c3773400db0::t_1f39f889cb8000 25,56,85,114,141,168
+Packages/Core/Sources/Networking/Endpoints/AliasEndpoints.swift
+  s_842c3773400db0::t_1f39f889cb8000 57,97,203,265,304
+Packages/Core/Sources/Networking/Endpoints/MailboxEndpoints.swift
+  s_842c3773400db0::t_1f39f889cb8000 32,57,82
+Packages/Core/Sources/Networking/Endpoints/UserEndpoints.swift
+  s_842c3773400db0::t_1f39f889cb8000 32,77
+Packages/Core/Tests/NetworkingTests/URLBuildingTests.swift
+  s_842c3773400db0::t_1f39f889cb8000 12
+Packages/Core/Sources/Networking/Endpoints/PaymentEndpoints.swift
+  s_842c3773400db0::t_1f39f889cb8000 26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "2ae4737a1a50e1795f0bd1e235273b38274a6b1c",
+  "prompts": {},
+  "sessions": {
+    "s_842c3773400db0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "78905bb3-0b7a-415b-aa83-d8766933a2b7",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Thanh-Nhon Nguyen <thanh-nhon.nguyen@proton.ch>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 14,
+        "output_tokens": 1383,
+        "cache_creation_input_tokens": 11955,
+        "cache_read_input_tokens": 149035
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 14,
+          "output_tokens": 1383,
+          "cache_creation_input_tokens": 11955,
+          "cache_read_input_tokens": 149035
+        }
+      },
+      "tool_uses": {
+        "bash": 6
+      }
+    },
+    "carried": {
+      "total": {
+        "input_tokens": 12,
+        "output_tokens": 2067,
+        "cache_creation_input_tokens": 3335,
+        "cache_read_input_tokens": 346424
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 12,
+          "output_tokens": 2067,
+          "cache_creation_input_tokens": 3335,
+          "cache_read_input_tokens": 346424
+        }
+      }
+    },
+    "by_prompt": {
+      "s_842c3773400db0": {
+        "input_tokens": 14,
+        "output_tokens": 1383,
+        "cache_creation_input_tokens": 11955,
+        "cache_read_input_tokens": 149035
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
