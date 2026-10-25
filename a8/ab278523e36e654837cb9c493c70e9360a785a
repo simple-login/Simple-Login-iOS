@@ -1,0 +1,85 @@
+SimpleLogin.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved
+  s_842c3773400db0::t_0b67713a7d5f48 2,9-10
+Packages/DesignSystem/Package.swift
+  s_842c3773400db0::t_80d0a13fbcc379 7-8
+Packages/App/Package.swift
+  s_842c3773400db0::t_80d0a13fbcc379 7-8
+  s_842c3773400db0::t_0b67713a7d5f48 50
+Packages/App/Package.resolved
+  s_842c3773400db0::t_2c7faafd1690f7 1,3-8,11-15
+  s_842c3773400db0::t_0b67713a7d5f48 2,9-10
+Packages/App/Tests/AppTests/AppTests.swift
+  s_842c3773400db0::t_0528b5c3209b9c 6-7
+Packages/Models/Package.swift
+  s_842c3773400db0::t_80d0a13fbcc379 7-8
+Packages/Features/Package.swift
+  s_842c3773400db0::t_80d0a13fbcc379 7-8
+SimpleLogin.xcodeproj/project.pbxproj
+  s_842c3773400db0::t_53495ee966dbdd 305-307,314,317-320,329-331,338,342-345
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a8ab278523e36e654837cb9c493c70e9360a785a",
+  "prompts": {},
+  "sessions": {
+    "s_842c3773400db0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "78905bb3-0b7a-415b-aa83-d8766933a2b7",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": null
+    }
+  },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 45,
+    "ai_accepted": 45,
+    "git_diff_deleted_lines": 15,
+    "git_diff_added_lines": 45,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 45,
+        "ai_accepted": 45
+      }
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 10,
+        "output_tokens": 900,
+        "cache_creation_input_tokens": 1854,
+        "cache_read_input_tokens": 136806
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 10,
+          "output_tokens": 900,
+          "cache_creation_input_tokens": 1854,
+          "cache_read_input_tokens": 136806
+        }
+      },
+      "tool_uses": {
+        "bash": 5
+      }
+    },
+    "by_prompt": {
+      "s_842c3773400db0": {
+        "input_tokens": 10,
+        "output_tokens": 900,
+        "cache_creation_input_tokens": 1854,
+        "cache_read_input_tokens": 136806
+      }
+    }
+  },
+  "activity": {
+    "added_sloc": 2,
+    "deleted_sloc": 5,
+    "checkpoints": 2,
+    "span_seconds": 11
+  },
+  "proton_build": "1.7.6-proton.8"
+}
