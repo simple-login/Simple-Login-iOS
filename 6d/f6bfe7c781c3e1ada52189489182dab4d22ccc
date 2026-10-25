@@ -1,0 +1,217 @@
+Packages/Models/Sources/Models/CustomDomain.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Core/Sources/Storage/Storage.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Features/Sources/ShareFeature/ShareFeature.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Core/Tests/NetworkingTests/EndpointEncodingTests.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Features/Sources/CreateAliasFeature/CreateAliasFeature.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Features/Tests/AliasesFeatureTests/AliasesFeatureTests.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Features/Tests/CreateAliasFeatureTests/CreateAliasFeatureTests.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Core/Sources/NetworkingMocks/StubURLProtocol.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Core/Sources/Utils/Utils.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Core/Tests/NetworkingTests/URLBuildingTests.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Core/Sources/Networking/Endpoints/AliasEndpoints.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/App/Sources/AutoFillKit/AutoFillKit.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Features/Tests/ManageFeatureTests/ManageFeatureTests.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Models/Sources/Models/Responses.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Features/Sources/ManageFeature/ManageFeature.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Features/Sources/AliasesFeature/AliasesFeature.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Core/Tests/NetworkingTests/StubURLProtocolTests.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Features/Tests/AuthFeatureTests/AuthFeatureTests.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Models/Tests/ModelsTests/UserInfoTests.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Models/Tests/ModelsTests/Fixture.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Models/Sources/Models/AliasOptions.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Core/Sources/Networking/Endpoints/CustomDomainEndpoints.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/App/Tests/ShareExtensionKitTests/ShareExtensionKitTests.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Models/Sources/Models/Alias.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/DesignSystem/Sources/DesignSystem/DesignSystem.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Models/Tests/ModelsTests/PreferencesTests.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Core/Tests/StorageTests/StorageTests.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Features/Sources/SubscriptionFeature/SubscriptionFeature.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Features/Sources/FeatureShared/FeatureShared.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Features/Tests/ShareFeatureTests/ShareFeatureTests.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Features/Sources/LockFeature/LockFeature.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/App/Tests/AppTests/AppTests.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Core/Sources/Networking/Endpoints/ContactEndpoints.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Core/Sources/Networking/Endpoints/AuthEndpoints.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+AppTarget/SimpleLoginApp.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Features/Tests/AliasDetailFeatureTests/AliasDetailFeatureTests.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Core/Sources/Networking/Endpoints/SettingEndpoints.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Features/Tests/AccountFeatureTests/AccountFeatureTests.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Features/Tests/SubscriptionFeatureTests/SubscriptionFeatureTests.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Models/Sources/Models/Activity.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Models/Sources/Models/Enums.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Models/Tests/ModelsTests/DecodingTests.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Core/Sources/NetworkingMocks/MockAPIClient.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Core/Sources/Networking/APIClient.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Features/Sources/SettingsFeature/SettingsFeature.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Core/Tests/NetworkingTests/APIClientTests.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Models/Sources/Models/User.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Models/Tests/ModelsTests/IDsTests.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Core/Sources/Networking/Pagination.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Features/Sources/AliasDetailFeature/AliasDetailFeature.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Models/Sources/Models/Settings.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Core/Sources/Networking/APIError.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Features/Tests/SettingsFeatureTests/SettingsFeatureTests.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Models/Sources/Models/Contact.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Models/Tests/ModelsTests/EncodingTests.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Core/Tests/NetworkingTests/MockAPIClientTests.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Core/Sources/Networking/Endpoints/UserEndpoints.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Features/Sources/AutoFillFeature/AutoFillFeature.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Features/Tests/LockFeatureTests/LockFeatureTests.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Features/Tests/AutoFillFeatureTests/AutoFillFeatureTests.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Features/Sources/AccountFeature/AccountFeature.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Features/Sources/AuthFeature/AuthFeature.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Models/Sources/Models/IDs.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/App/Tests/AutoFillKitTests/AutoFillKitTests.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Models/Sources/Models/Coding.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Features/Tests/FeatureSharedTests/FeatureSharedTests.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Core/Tests/UtilsTests/UtilsTests.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Models/Sources/Models/Mailbox.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Core/Sources/Networking/HTTPMethod.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/App/Sources/App/AppEntry.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/DesignSystem/Tests/DesignSystemTests/DesignSystemTests.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Core/Sources/Networking/Endpoint.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Core/Sources/Networking/Endpoints/MailboxEndpoints.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/App/Sources/ShareExtensionKit/ShareExtensionKit.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Core/Sources/Networking/Endpoints/PaymentEndpoints.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Models/Sources/Models/Preferences.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+Packages/Models/Tests/ModelsTests/ResponsesTests.swift
+  s_3edb13441d79f6::t_90b0b62a531b63 1-20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "6df6bfe7c781c3e1ada52189489182dab4d22ccc",
+  "prompts": {},
+  "sessions": {
+    "s_3edb13441d79f6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "14247e76-311b-4ec8-ba2d-305d49a56234",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Thanh-Nhon Nguyen <thanh-nhon.nguyen@proton.ch>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 18,
+        "output_tokens": 5579,
+        "cache_creation_input_tokens": 15328,
+        "cache_read_input_tokens": 203671
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 18,
+          "output_tokens": 5579,
+          "cache_creation_input_tokens": 15328,
+          "cache_read_input_tokens": 203671
+        }
+      },
+      "tool_uses": {
+        "bash": 10
+      }
+    },
+    "carried": {
+      "total": {
+        "input_tokens": 26,
+        "output_tokens": 3240,
+        "cache_creation_input_tokens": 49677,
+        "cache_read_input_tokens": 368896
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 26,
+          "output_tokens": 3240,
+          "cache_creation_input_tokens": 49677,
+          "cache_read_input_tokens": 368896
+        }
+      }
+    },
+    "by_prompt": {
+      "s_3edb13441d79f6": {
+        "input_tokens": 18,
+        "output_tokens": 5579,
+        "cache_creation_input_tokens": 15328,
+        "cache_read_input_tokens": 203671
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
