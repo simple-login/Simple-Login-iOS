@@ -1,0 +1,71 @@
+Packages/Core/Sources/Storage/KeychainStore.swift
+  s_821b9f7d20c23c::t_3d64d09e2867a4 2,71,75-80,85,90-95,97,100-106
+Packages/App/Package.resolved
+  s_821b9f7d20c23c::t_a8f307584ac6e0 12-20
+Packages/Core/Package.swift
+  s_821b9f7d20c23c::t_9842d8ec079a50 48,78-81
+SimpleLogin.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved
+  s_821b9f7d20c23c::t_bb5e9b7786eea6 2,12-20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "961ff4e5e14cebbf7b82b72bb6bd602260cda203",
+  "prompts": {},
+  "sessions": {
+    "s_821b9f7d20c23c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "47d70b93-e6f9-4d33-b2c2-88d787393ad4",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Thanh-Nhon Nguyen <thanh-nhon.nguyen@proton.ch>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 26,
+        "output_tokens": 4069,
+        "cache_creation_input_tokens": 28450,
+        "cache_read_input_tokens": 423147
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 26,
+          "output_tokens": 4069,
+          "cache_creation_input_tokens": 28450,
+          "cache_read_input_tokens": 423147
+        }
+      },
+      "tool_uses": {
+        "bash": 13
+      }
+    },
+    "carried": {
+      "total": {
+        "input_tokens": 22,
+        "output_tokens": 5684,
+        "cache_creation_input_tokens": 8595,
+        "cache_read_input_tokens": 520889
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 22,
+          "output_tokens": 5684,
+          "cache_creation_input_tokens": 8595,
+          "cache_read_input_tokens": 520889
+        }
+      }
+    },
+    "by_prompt": {
+      "s_821b9f7d20c23c": {
+        "input_tokens": 26,
+        "output_tokens": 4069,
+        "cache_creation_input_tokens": 28450,
+        "cache_read_input_tokens": 423147
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
