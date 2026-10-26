@@ -1,0 +1,74 @@
+Packages/Core/Tests/StorageTests/LockSettingsStoreTests.swift
+  s_7e7abaed996201::t_4560ca01d09eae 37-38,56,59-61
+Packages/Models/Sources/Models/Preferences.swift
+  s_7e7abaed996201::t_4560ca01d09eae 203-204,208,211
+Packages/Core/Sources/Storage/LockSettingsStore.swift
+  s_7e7abaed996201::t_4560ca01d09eae 28-30,41-48
+Packages/Models/Tests/ModelsTests/PreferencesTests.swift
+  s_7e7abaed996201::t_4560ca01d09eae 91-92,94-106
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c2ec2dd9d6f24bf3375f032bd1a1d8dddd83d573",
+  "prompts": {},
+  "sessions": {
+    "s_7e7abaed996201": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5b0e8e95-5c98-44aa-8c31-f3ae451f2513",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Thanh-Nhon Nguyen <thanh-nhon.nguyen@proton.ch>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 16,
+        "output_tokens": 5438,
+        "cache_creation_input_tokens": 21324,
+        "cache_read_input_tokens": 202328
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 16,
+          "output_tokens": 5438,
+          "cache_creation_input_tokens": 21324,
+          "cache_read_input_tokens": 202328
+        }
+      },
+      "tool_uses": {
+        "bash": 5,
+        "exitplanmode": 1,
+        "toolsearch": 1,
+        "write": 1
+      }
+    },
+    "carried": {
+      "total": {
+        "input_tokens": 10,
+        "output_tokens": 1239,
+        "cache_creation_input_tokens": 5105,
+        "cache_read_input_tokens": 203791
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 10,
+          "output_tokens": 1239,
+          "cache_creation_input_tokens": 5105,
+          "cache_read_input_tokens": 203791
+        }
+      }
+    },
+    "by_prompt": {
+      "s_7e7abaed996201": {
+        "input_tokens": 16,
+        "output_tokens": 5438,
+        "cache_creation_input_tokens": 21324,
+        "cache_read_input_tokens": 202328
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
