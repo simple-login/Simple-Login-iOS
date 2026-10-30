@@ -1,0 +1,45 @@
+Packages/Core/Sources/Storage/LockSettingsStore.swift
+  h_8260517f1415f6 51-54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "eb39b66b3766e872a581fb58219903f7067ec058",
+  "prompts": {},
+  "humans": {
+    "h_8260517f1415f6": {
+      "author": "Thanh-Nhon Nguyen <thanh-nhon.nguyen@proton.ch>"
+    }
+  },
+  "commit_stats": {
+    "human_additions": 4,
+    "unknown_additions": 0,
+    "ai_additions": 0,
+    "ai_accepted": 0,
+    "git_diff_deleted_lines": 2,
+    "git_diff_added_lines": 4,
+    "tool_model_breakdown": {}
+  },
+  "token_usage": {
+    "carried": {
+      "total": {
+        "input_tokens": 6,
+        "output_tokens": 954,
+        "cache_creation_input_tokens": 3876,
+        "cache_read_input_tokens": 107898
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 6,
+          "output_tokens": 954,
+          "cache_creation_input_tokens": 3876,
+          "cache_read_input_tokens": 107898
+        }
+      }
+    },
+    "origins": [
+      "f6bd7e6ca955998813f28b68d141dcfff9b70c08"
+    ]
+  },
+  "proton_build": "1.7.6-proton.8"
+}

@@ -1,0 +1,79 @@
+Packages/Core/Sources/Storage/Preferences.swift
+  s_b0cc393cf66dfd::t_0bd29e2fa6e9a8 25-33
+  s_b0cc393cf66dfd::t_0ec32153f8d24a 1-15,18-24,34-85
+  s_b0cc393cf66dfd::t_4905a672bae8b7 16-17
+Packages/Core/Tests/StorageTests/PreferencesTests.swift
+  s_b0cc393cf66dfd::t_bd9fce29392a9f 1-41,43-93
+  s_b0cc393cf66dfd::t_0bd29e2fa6e9a8 42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ada2905c4d93d526cfc904fd6b7893730eec5402",
+  "prompts": {},
+  "sessions": {
+    "s_b0cc393cf66dfd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2c1dc58b-5be2-458c-9a3d-5e5ec439af22",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Thanh-Nhon Nguyen <thanh-nhon.nguyen@proton.ch>"
+    }
+  },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 178,
+    "ai_accepted": 178,
+    "git_diff_deleted_lines": 0,
+    "git_diff_added_lines": 178,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 178,
+        "ai_accepted": 178
+      }
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 8,
+        "output_tokens": 5018,
+        "cache_creation_input_tokens": 5810,
+        "cache_read_input_tokens": 313859
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 8,
+          "output_tokens": 5018,
+          "cache_creation_input_tokens": 5810,
+          "cache_read_input_tokens": 313859
+        }
+      },
+      "tool_uses": {
+        "bash": 4,
+        "edit": 1,
+        "write": 2
+      }
+    },
+    "by_prompt": {
+      "s_b0cc393cf66dfd": {
+        "input_tokens": 8,
+        "output_tokens": 5018,
+        "cache_creation_input_tokens": 5810,
+        "cache_read_input_tokens": 313859
+      }
+    },
+    "origins": [
+      "451359a38f0933c39585a9192430ea239e6308f8"
+    ]
+  },
+  "activity": {
+    "added_sloc": 156,
+    "deleted_sloc": 3,
+    "checkpoints": 4,
+    "span_seconds": 30
+  },
+  "proton_build": "1.7.6-proton.8"
+}

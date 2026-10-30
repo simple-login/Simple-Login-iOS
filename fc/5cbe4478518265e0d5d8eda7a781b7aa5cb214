@@ -1,0 +1,92 @@
+Packages/Core/Tests/StorageTests/Stubs.swift
+  s_3edb13441d79f6::t_29fc842f91e81e 1-20
+Packages/Core/Tests/StorageTests/KeychainStoreTests.swift
+  s_3edb13441d79f6::t_29fc842f91e81e 1-20
+Packages/Core/Sources/StorageMocks/InMemoryKeychain.swift
+  s_3edb13441d79f6::t_29fc842f91e81e 1-20
+Packages/Core/Sources/StorageMocks/InMemoryPreferences.swift
+  s_3edb13441d79f6::t_29fc842f91e81e 1-20
+Packages/Core/Sources/Storage/LegacyCleaner.swift
+  s_3edb13441d79f6::t_29fc842f91e81e 1-20
+Packages/Core/Sources/Storage/StorageConstants.swift
+  s_3edb13441d79f6::t_29fc842f91e81e 1-20
+Packages/Core/Tests/StorageTests/SessionStoreTests.swift
+  s_3edb13441d79f6::t_29fc842f91e81e 1-20
+Packages/Core/Sources/Storage/SessionStore.swift
+  s_3edb13441d79f6::t_29fc842f91e81e 1-20
+Packages/Core/Sources/Storage/KeychainStore.swift
+  s_3edb13441d79f6::t_29fc842f91e81e 1-20
+Packages/Core/Tests/StorageTests/LegacyCleanerTests.swift
+  s_3edb13441d79f6::t_29fc842f91e81e 1-20
+Packages/Core/Sources/Storage/Preferences.swift
+  s_3edb13441d79f6::t_29fc842f91e81e 1-20
+Packages/Core/Tests/StorageTests/PreferencesTests.swift
+  s_3edb13441d79f6::t_29fc842f91e81e 1-20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "fc5cbe4478518265e0d5d8eda7a781b7aa5cb214",
+  "prompts": {},
+  "sessions": {
+    "s_3edb13441d79f6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "14247e76-311b-4ec8-ba2d-305d49a56234",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Thanh-Nhon Nguyen <thanh-nhon.nguyen@proton.ch>"
+    }
+  },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 240,
+    "ai_accepted": 240,
+    "git_diff_deleted_lines": 0,
+    "git_diff_added_lines": 240,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 240,
+        "ai_accepted": 240
+      }
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 2,
+        "output_tokens": 192,
+        "cache_creation_input_tokens": 409,
+        "cache_read_input_tokens": 38057
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 2,
+          "output_tokens": 192,
+          "cache_creation_input_tokens": 409,
+          "cache_read_input_tokens": 38057
+        }
+      },
+      "tool_uses": {
+        "bash": 12
+      }
+    },
+    "by_prompt": {
+      "s_3edb13441d79f6": {
+        "input_tokens": 2,
+        "output_tokens": 192,
+        "cache_creation_input_tokens": 409,
+        "cache_read_input_tokens": 38057
+      }
+    },
+    "origins": [
+      "87bf7382736ddbaf4d308aebb64bcdd0ade7bd87"
+    ]
+  },
+  "activity": {
+    "added_sloc": 228,
+    "checkpoints": 1
+  },
+  "proton_build": "1.7.6-proton.8"
+}

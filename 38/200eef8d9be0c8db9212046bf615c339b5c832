@@ -1,0 +1,83 @@
+Packages/Core/Sources/StorageMocks/InMemoryPreferences.swift
+  s_b0cc393cf66dfd::t_01956f5c470876 1-50
+Packages/Core/Package.swift
+  s_b0cc393cf66dfd::t_952a3a4e3aaf1b 41-44,80-84,87
+Packages/Core/Tests/StorageTests/Stubs.swift
+  s_b0cc393cf66dfd::t_952a3a4e3aaf1b 1-13
+Packages/Core/Tests/StorageTests/SessionStoreTests.swift
+  s_b0cc393cf66dfd::t_1f38e22992b72d 1-86
+Packages/Core/Sources/Storage/SessionStore.swift
+  s_b0cc393cf66dfd::t_27dc3c5f635361 1-48
+Packages/Core/Sources/StorageMocks/InMemoryKeychain.swift
+  s_b0cc393cf66dfd::t_1f6395f49b4c41 1-48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "38200eef8d9be0c8db9212046bf615c339b5c832",
+  "prompts": {},
+  "sessions": {
+    "s_b0cc393cf66dfd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2c1dc58b-5be2-458c-9a3d-5e5ec439af22",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Thanh-Nhon Nguyen <thanh-nhon.nguyen@proton.ch>"
+    }
+  },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 255,
+    "ai_accepted": 255,
+    "git_diff_deleted_lines": 13,
+    "git_diff_added_lines": 255,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 255,
+        "ai_accepted": 255
+      }
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 6,
+        "output_tokens": 5230,
+        "cache_creation_input_tokens": 6798,
+        "cache_read_input_tokens": 253072
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 6,
+          "output_tokens": 5230,
+          "cache_creation_input_tokens": 6798,
+          "cache_read_input_tokens": 253072
+        }
+      },
+      "tool_uses": {
+        "bash": 2,
+        "write": 4
+      }
+    },
+    "by_prompt": {
+      "s_b0cc393cf66dfd": {
+        "input_tokens": 6,
+        "output_tokens": 5230,
+        "cache_creation_input_tokens": 6798,
+        "cache_read_input_tokens": 253072
+      }
+    },
+    "origins": [
+      "efb78648d936876120ee0e80196d513b233f1232"
+    ]
+  },
+  "activity": {
+    "added_sloc": 225,
+    "deleted_sloc": 23,
+    "checkpoints": 5,
+    "span_seconds": 16
+  },
+  "proton_build": "1.7.6-proton.8"
+}
