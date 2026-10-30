@@ -1,0 +1,65 @@
+.gitlab-ci.yml
+  s_c5bab183e7fac1::t_668c1e4c5d7ec0 71-72,74-80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "bab89306ef1ecb4906e683959cb9c52927687c81",
+  "prompts": {},
+  "sessions": {
+    "s_c5bab183e7fac1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a0fe5f26-dcbb-4264-927e-fb2e26ddef7c",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Thanh-Nhon Nguyen <thanh-nhon.nguyen@proton.ch>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 4,
+        "output_tokens": 320,
+        "cache_creation_input_tokens": 9549,
+        "cache_read_input_tokens": 37054
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 4,
+          "output_tokens": 320,
+          "cache_creation_input_tokens": 9549,
+          "cache_read_input_tokens": 37054
+        }
+      },
+      "tool_uses": {
+        "bash": 2
+      }
+    },
+    "carried": {
+      "total": {
+        "input_tokens": 10,
+        "output_tokens": 1381,
+        "cache_creation_input_tokens": 3410,
+        "cache_read_input_tokens": 372681
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 10,
+          "output_tokens": 1381,
+          "cache_creation_input_tokens": 3410,
+          "cache_read_input_tokens": 372681
+        }
+      }
+    },
+    "by_prompt": {
+      "s_c5bab183e7fac1": {
+        "input_tokens": 4,
+        "output_tokens": 320,
+        "cache_creation_input_tokens": 9549,
+        "cache_read_input_tokens": 37054
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
