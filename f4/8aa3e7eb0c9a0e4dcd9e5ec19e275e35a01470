@@ -1,0 +1,68 @@
+AppTarget/Info.plist
+  s_d20a0555f9f885::t_cbafd0d9db6c0b 40-41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f48aa3e7eb0c9a0e4dcd9e5ec19e275e35a01470",
+  "prompts": {},
+  "sessions": {
+    "s_d20a0555f9f885": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "12400772-6c1d-4511-9808-866627961895",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Thanh-Nhon Nguyen <thanh-nhon.nguyen@proton.ch>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 42,
+        "output_tokens": 9285,
+        "cache_creation_input_tokens": 59615,
+        "cache_read_input_tokens": 782548
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 42,
+          "output_tokens": 9285,
+          "cache_creation_input_tokens": 59615,
+          "cache_read_input_tokens": 782548
+        }
+      },
+      "tool_uses": {
+        "bash": 14,
+        "exitplanmode": 1,
+        "toolsearch": 1,
+        "write": 2
+      }
+    },
+    "carried": {
+      "total": {
+        "input_tokens": 18,
+        "output_tokens": 2470,
+        "cache_creation_input_tokens": 17636,
+        "cache_read_input_tokens": 164989
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 18,
+          "output_tokens": 2470,
+          "cache_creation_input_tokens": 17636,
+          "cache_read_input_tokens": 164989
+        }
+      }
+    },
+    "by_prompt": {
+      "s_d20a0555f9f885": {
+        "input_tokens": 42,
+        "output_tokens": 9285,
+        "cache_creation_input_tokens": 59615,
+        "cache_read_input_tokens": 782548
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
