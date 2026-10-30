@@ -16,6 +16,20 @@ AppTarget/Info.plist
       "human_author": "Thanh-Nhon Nguyen <thanh-nhon.nguyen@proton.ch>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 2,
+    "ai_accepted": 2,
+    "git_diff_deleted_lines": 4,
+    "git_diff_added_lines": 2,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 2,
+        "ai_accepted": 2
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
@@ -63,6 +77,11 @@ AppTarget/Info.plist
         "cache_read_input_tokens": 782548
       }
     }
+  },
+  "activity": {
+    "added_sloc": 2,
+    "deleted_sloc": 4,
+    "checkpoints": 2
   },
   "proton_build": "1.7.6-proton.8"
 }
