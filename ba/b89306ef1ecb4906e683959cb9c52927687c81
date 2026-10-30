@@ -16,6 +16,20 @@
       "human_author": "Thanh-Nhon Nguyen <thanh-nhon.nguyen@proton.ch>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 9,
+    "ai_accepted": 9,
+    "git_diff_deleted_lines": 1,
+    "git_diff_added_lines": 9,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 9,
+        "ai_accepted": 9
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
@@ -60,6 +74,11 @@
         "cache_read_input_tokens": 37054
       }
     }
+  },
+  "activity": {
+    "added_sloc": 9,
+    "deleted_sloc": 1,
+    "checkpoints": 1
   },
   "proton_build": "1.7.6-proton.8"
 }
