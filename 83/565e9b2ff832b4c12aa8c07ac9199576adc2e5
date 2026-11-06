@@ -1,0 +1,26 @@
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "83565e9b2ff832b4c12aa8c07ac9199576adc2e5",
+  "prompts": {},
+  "token_usage": {
+    "carried": {
+      "total": {
+        "input_tokens": 28,
+        "output_tokens": 4095,
+        "cache_creation_input_tokens": 22259,
+        "cache_read_input_tokens": 317629
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 28,
+          "output_tokens": 4095,
+          "cache_creation_input_tokens": 22259,
+          "cache_read_input_tokens": 317629
+        }
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
