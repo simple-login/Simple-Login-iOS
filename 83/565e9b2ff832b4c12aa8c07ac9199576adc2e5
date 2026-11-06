@@ -4,6 +4,15 @@
   "git_ai_version": "1.7.6",
   "base_commit_sha": "83565e9b2ff832b4c12aa8c07ac9199576adc2e5",
   "prompts": {},
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 0,
+    "ai_accepted": 0,
+    "git_diff_deleted_lines": 1,
+    "git_diff_added_lines": 0,
+    "tool_model_breakdown": {}
+  },
   "token_usage": {
     "carried": {
       "total": {
@@ -21,6 +30,10 @@
         }
       }
     }
+  },
+  "activity": {
+    "deleted_sloc": 1,
+    "checkpoints": 1
   },
   "proton_build": "1.7.6-proton.8"
 }
