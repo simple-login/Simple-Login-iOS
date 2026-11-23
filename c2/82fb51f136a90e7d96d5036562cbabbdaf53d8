@@ -1,0 +1,35 @@
+SimpleLogin/SimpleLogin.xcodeproj/project.pbxproj
+  h_8260517f1415f6 1252,1264,1280,1292,1436,1462,1563,1575,1591,1603
+SimpleLogin/SimpleLogin/Info.plist
+  h_8260517f1415f6 34-35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c282fb51f136a90e7d96d5036562cbabbdaf53d8",
+  "prompts": {},
+  "humans": {
+    "h_8260517f1415f6": {
+      "author": "Thanh-Nhon Nguyen <thanh-nhon.nguyen@proton.ch>"
+    }
+  },
+  "token_usage": {
+    "carried": {
+      "total": {
+        "input_tokens": 22,
+        "output_tokens": 1708,
+        "cache_creation_input_tokens": 26847,
+        "cache_read_input_tokens": 300771
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 22,
+          "output_tokens": 1708,
+          "cache_creation_input_tokens": 26847,
+          "cache_read_input_tokens": 300771
+        }
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
