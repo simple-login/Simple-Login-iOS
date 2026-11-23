@@ -1,0 +1,49 @@
+SimpleLogin/SimpleLogin/AppDelegate.swift
+  s_621c5c1e07ed82::t_1bec3b8d79352f 8,12-13,17-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "13a364fc54a5c2eed04bcde0bfad28440bcd4789",
+  "prompts": {},
+  "sessions": {
+    "s_621c5c1e07ed82": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "869e035c-de1e-4edb-9e79-f1833fc858e6",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Thanh-Nhon Nguyen <thanh-nhon.nguyen@proton.ch>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 12,
+        "output_tokens": 2061,
+        "cache_creation_input_tokens": 20252,
+        "cache_read_input_tokens": 153608
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 12,
+          "output_tokens": 2061,
+          "cache_creation_input_tokens": 20252,
+          "cache_read_input_tokens": 153608
+        }
+      },
+      "tool_uses": {
+        "bash": 6
+      }
+    },
+    "by_prompt": {
+      "s_621c5c1e07ed82": {
+        "input_tokens": 12,
+        "output_tokens": 2061,
+        "cache_creation_input_tokens": 20252,
+        "cache_read_input_tokens": 153608
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
