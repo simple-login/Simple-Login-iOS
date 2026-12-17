@@ -78,7 +78,7 @@ struct Tab<Content: View>: View {
 }
 
 enum TabBarItem {
-    case aliases, advanced, myAccount, settings
+    case aliases, advanced, myAccount, settings, create
 
     var title: String {
         switch self {
@@ -90,6 +90,8 @@ enum TabBarItem {
             return "My account"
         case .settings:
             return "Settings"
+        case .create:
+            return "Create alias"
         }
     }
 
@@ -103,6 +105,8 @@ enum TabBarItem {
             return "person"
         case .settings:
             return "gear.circle"
+        case .create:
+            return "plus"
         }
     }
 
@@ -116,6 +120,8 @@ enum TabBarItem {
             return "person.fill"
         case .settings:
             return "gear.circle.fill"
+        case .create:
+            return "plus"
         }
     }
 }

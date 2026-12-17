@@ -47,34 +47,7 @@ struct MainView: View {
             }
         })
 
-        TabView(selection: $selectedItem) {
-            AliasesView(session: session,
-                        reachabilityObserver: reachabilityObserver,
-                        managedObjectContext: managedObjectContext,
-                        createdAlias: $createdAlias, 
-                        onUpgrade: beginUpgradeFlow)
-            .tag(TabBarItem.aliases)
-
-            AdvancedView()
-                .tag(TabBarItem.advanced)
-
-            AccountView(session: session,
-                        upgradeNeeded: $upgradeNeeded,
-                        onLogOut: onLogOut)
-            .tag(TabBarItem.myAccount)
-
-            SettingsView()
-                .tag(TabBarItem.settings)
-        }
-        .ignoresSafeArea(.keyboard)
-        .safeAreaInset(edge: .bottom) {
-            MainTabBar(selectedItem: $selectedItem) {
-                Vibration.light.vibrate()
-                selectedSheet = .createAlias
-            }
-            // Non-transparent but very pale color to prevent underlying tabs from being tapped
-            .background(Color.white.opacity(0.01))
-        }
+        tabView
         .emptyPlaceholder(isEmpty: !viewModel.canShowDetails, useZStack: true) {
             ZStack {
                 Color(.systemBackground)
@@ -140,6 +113,90 @@ struct MainView: View {
         }
     }
 
+    @ViewBuilder
+    private var tabView: some View {
+        if #available(iOS 26, *) {
+            // Native glass tab bar, "+" takes the separated trailing slot and never becomes selected
+            TabView(selection: Binding(get: { selectedItem }, set: { item in
+                if item == .create {
+                    openCreateAlias()
+                } else {
+                    selectedItem = item
+                }
+            })) {
+                SwiftUI.Tab(TabBarItem.aliases.title, systemImage: TabBarItem.aliases.image, value: .aliases) {
+                    aliasesView
+                }
+                SwiftUI.Tab(TabBarItem.advanced.title, systemImage: TabBarItem.advanced.image, value: .advanced) {
+                    AdvancedView()
+                }
+                SwiftUI.Tab(TabBarItem.settings.title, systemImage: TabBarItem.settings.image, value: .settings) {
+                    SettingsView()
+                }
+                SwiftUI.Tab(TabBarItem.myAccount.title, systemImage: TabBarItem.myAccount.image, value: .myAccount) {
+                    accountView
+                }
+                SwiftUI.Tab(TabBarItem.create.title, systemImage: TabBarItem.create.image, value: .create, role: createTabRole) {
+                    EmptyView()
+                }
+            }
+            .tint(.slPurple)
+            .ignoresSafeArea(.keyboard)
+        } else {
+            TabView(selection: $selectedItem) {
+                aliasesView
+                    .tag(TabBarItem.aliases)
+                    .hiddenSystemTabBar()
+
+                AdvancedView()
+                    .tag(TabBarItem.advanced)
+                    .hiddenSystemTabBar()
+
+                accountView
+                    .tag(TabBarItem.myAccount)
+                    .hiddenSystemTabBar()
+
+                SettingsView()
+                    .tag(TabBarItem.settings)
+                    .hiddenSystemTabBar()
+            }
+            .ignoresSafeArea(.keyboard)
+            .safeAreaInset(edge: .bottom) {
+                MainTabBar(selectedItem: $selectedItem, onSelectCreate: openCreateAlias)
+                // Non-transparent but very pale color to prevent underlying tabs from being tapped
+                    .background(Color.white.opacity(0.01))
+            }
+        }
+    }
+
+    @available(iOS 26, *)
+    private var createTabRole: TabRole {
+        if #available(iOS 27, *) {
+            .prominent
+        } else {
+            .search
+        }
+    }
+
+    private var aliasesView: some View {
+        AliasesView(session: session,
+                    reachabilityObserver: reachabilityObserver,
+                    managedObjectContext: managedObjectContext,
+                    createdAlias: $createdAlias,
+                    onUpgrade: beginUpgradeFlow)
+    }
+
+    private var accountView: some View {
+        AccountView(session: session,
+                    upgradeNeeded: $upgradeNeeded,
+                    onLogOut: onLogOut)
+    }
+
+    private func openCreateAlias() {
+        Vibration.light.vibrate()
+        selectedSheet = .createAlias
+    }
+
     private var biometricAuthFailureAlert: Alert {
         Alert(title: Text("Authentication failed"),
               message: Text("This account is protected, you must authenticate to continue."),
@@ -185,5 +242,33 @@ final class MainViewModel: ObservableObject {
 
     func requestAuthenticationIfNeeded() {
         canShowDetails = !(biometricAuthEnabled && ultraProtectionEnabled)
+    }
+}
+
+private extension View {
+    // MainTabBar replaces the system one, otherwise iPadOS 18 shows an empty floating tab bar on top
+    @ViewBuilder
+    func hiddenSystemTabBar() -> some View {
+        if #available(iOS 18, *) {
+            // toolbar(.hidden, for: .tabBar) gets lost on iPadOS 18 after the biometric lock overlay
+            background(SystemTabBarHider())
+        } else if #available(iOS 16, *) {
+            toolbar(.hidden, for: .tabBar)
+        } else {
+            self
+        }
+    }
+}
+
+@available(iOS 18, *)
+private struct SystemTabBarHider: UIViewControllerRepresentable {
+    func makeUIViewController(context: Context) -> ViewController { ViewController() }
+    func updateUIViewController(_ uiViewController: ViewController, context: Context) {}
+
+    final class ViewController: UIViewController {
+        override func viewWillLayoutSubviews() {
+            super.viewWillLayoutSubviews()
+            tabBarController?.isTabBarHidden = true
+        }
     }
 }
