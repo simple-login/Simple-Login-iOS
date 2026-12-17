@@ -20,6 +20,20 @@ SimpleLogin/SimpleLogin/Modules/Main/MainTabBar.swift
       "human_author": "Thanh-Nhon Nguyen <thanh-nhon.nguyen@proton.ch>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 88,
+    "ai_accepted": 88,
+    "git_diff_deleted_lines": 29,
+    "git_diff_added_lines": 88,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 88,
+        "ai_accepted": 88
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
@@ -50,6 +64,12 @@ SimpleLogin/SimpleLogin/Modules/Main/MainTabBar.swift
         "cache_read_input_tokens": 2241081
       }
     }
+  },
+  "activity": {
+    "added_sloc": 81,
+    "deleted_sloc": 27,
+    "checkpoints": 3,
+    "span_seconds": 103
   },
   "proton_build": "1.7.6-proton.8"
 }
