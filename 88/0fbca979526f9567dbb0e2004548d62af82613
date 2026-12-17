@@ -1,0 +1,83 @@
+SimpleLogin/SimpleLogin/Modules/Main/MainTabBar.swift
+  s_75ba41b68efcbb::t_f962eda23f1b53 81,93-94,108-109,123-124
+SimpleLogin/SimpleLogin/Modules/Main/MainView.swift
+  s_75ba41b68efcbb::t_9e375e1d337157 199
+  s_75ba41b68efcbb::t_54902ffd0ab210 139,169-178
+  s_75ba41b68efcbb::t_f6b323bff696c2 50,116-138,140-148,150-152,154-156,158-160,162-168,179-198,257
+  s_94d8cae142eff5::t_b74ba4b66ace4f 149,153,157,161,247-256
+  s_94d8cae142eff5::t_0fd988ed8034f1 258
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "880fbca979526f9567dbb0e2004548d62af82613",
+  "prompts": {},
+  "sessions": {
+    "s_75ba41b68efcbb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "65437114-d4da-404d-b74d-c7e5b491d3a2",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Thanh-Nhon Nguyen <thanh-nhon.nguyen@proton.ch>"
+    },
+    "s_94d8cae142eff5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "37535d5f-3088-4ac2-8b8f-1d2fb9f4c97c",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": null
+    }
+  },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 104,
+    "ai_accepted": 104,
+    "git_diff_deleted_lines": 29,
+    "git_diff_added_lines": 104,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 104,
+        "ai_accepted": 104
+      }
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 86,
+        "output_tokens": 20134,
+        "cache_creation_input_tokens": 69503,
+        "cache_read_input_tokens": 2241081
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 86,
+          "output_tokens": 20134,
+          "cache_creation_input_tokens": 69503,
+          "cache_read_input_tokens": 2241081
+        }
+      },
+      "tool_uses": {
+        "bash": 34,
+        "monitor": 1,
+        "read": 5
+      }
+    },
+    "by_prompt": {
+      "s_75ba41b68efcbb": {
+        "input_tokens": 86,
+        "output_tokens": 20134,
+        "cache_creation_input_tokens": 69503,
+        "cache_read_input_tokens": 2241081
+      }
+    }
+  },
+  "activity": {
+    "added_sloc": 15,
+    "checkpoints": 1
+  },
+  "proton_build": "1.7.6-proton.8"
+}
